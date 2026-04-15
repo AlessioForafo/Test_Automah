@@ -1,0 +1,787 @@
+Name: UI
+Id: g=5d96082fbebf72f43c3833c410ca435f
+Type: UICategoryFolder
+Children:
+- Name: DefaultStyleSheet
+  Id: g=8da2b5865c73184b748c69f73d34bedf
+  Type: StyleSheet
+  Children:
+  - Name: ButtonStyles
+    Id: g=ec8d2a4595e788bc1e5e2ed1f8b7075e
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=62431d0a2d9abf450604f6df2305bdc7
+      Type: ButtonStyle
+    - Name: Accent
+      Id: g=45ccde20f529397ad2e3cb32243a625a
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=0ffea6eef11b58b87ecf6b6de7f4a931
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: BorderColor
+        Id: g=593677397cc4e0813aacfbcedd1db5d6
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#075982"
+      - Name: TextColor
+        Id: g=9c9529b523fbdb0c2901af4414b77899
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+    - Name: BorderedRectangular
+      Id: g=7e41a64f7afe0bdd34d7f6718be5342c
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=56232003b369d487b6d70f7cb81c7fd5
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=22b4a0812bd91d40a5afc73ecfdf3a04
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=0fec352c77b3698ec4fd0ed587214a19
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=f7469258ae452011ca21a44433537d72
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+    - Name: BorderedCircular
+      Id: g=61a6d2175b1d8fac3e42802803e2c5b9
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=138c2f52406a6537aaf0ea4f719fe412
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=5d3ca03ec2d9d505292e34f84c761f26
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=587269537b50a0a950b0d51eb7dded33
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=8bc1b4c7d92190957c4bc581b8fc5dd0
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=c0af9172c2593ba7c7ceb59ae474ea3a
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Emergency
+      Id: g=e7445b39ef8628245c714815147c9199
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=e0734c91a3ae8210279ecca653f93cda
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#eb001b"
+      - Name: TextColor
+        Id: g=ea1501e639f5af7b80f251a7b4e4f4a4
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=4b8664457b2cfbefc3a97b5a532de9b5
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f8e71c"
+      - Name: BorderWidth
+        Id: g=ab426b2d880c8c78eee11aa8af279b72
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=67c2f612f22a51fe7b44f349966ca09b
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Transparent
+      Id: g=979637e17feb81dd6f82aefc08f65625
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=2d2e27b60c0b5b9681a313a81219b6bb
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderColor
+        Id: g=0d2379e04bea178fd73eb77c8e29660f
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderWidth
+        Id: g=f26ac5614ecf8b5ca42e5d394865d023
+        Type: BaseDataVariableType
+        DataType: Size
+  - Name: InputBoxStyles
+    Id: g=1caa20af5e468943449a381b1e5ecd96
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=c9b928d1f587e839e327c4c63758d426
+      Type: InputBoxStyle
+  - Name: SwitchStyles
+    Id: g=2cae8fdf8d891f2382e0fee5372d0686
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=cbf9469ba8c96b3c215597748ea349c3
+      Type: SwitchStyle
+  - Name: GaugeStyles
+    Id: g=650a3c3c7dbf759d4ce5f6bc1f57e25d
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=a7e52b3f2777a5c0663ee5a588d7a416
+      Type: GaugeStyle
+  - Name: NavigationPanelStyles
+    Id: g=b89c9e96f2f4549f578a6807ad319dc1
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=16e870961781cd107042bb6ab71b4557
+      Type: NavigationPanelStyle
+  - Name: ChartStyles
+    Id: g=5bcd6180e52cfad61a8edbf1670d70bf
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=8a93d22237b102ab949bdd3972127853
+      Type: ChartStyle
+  - Name: DataListStyles
+    Id: g=ffb15cb45bdffc270c9696e20cf081fb
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=00fcae560f173a95102e60f737ee5f39
+      Type: DataListStyle
+  - Name: ToolTipStyles
+    Id: g=068962b517f0630918cbe022ab305633
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=1bad21965963771ed3f1da7f4ad34548
+      Type: ToolTipStyle
+  - Name: ScrollBarStyles
+    Id: g=e309e58d3be98d1d99edd3f2af1518fa
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=9c81c4eb44b21cb39f40be5f8a643790
+      Type: ScrollBarStyle
+  - Name: AccordionStyles
+    Id: g=be4099d9160881a0d1554adae490fb40
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2a3cc31856b56e799b23191a6d241472
+      Type: AccordionStyle
+  - Name: PieChartStyles
+    Id: g=3e60bf1c6ee7c9710e41d89fa26ef91f
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=08d0addb7515a4eb983252e2868cd8f6
+      Type: PieChartStyle
+  - Name: HistogramChartStyles
+    Id: g=f7733dfeb220359ab54bc65ffea6aaa2
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=f06f8a8620f6df54fa9c6d8263740b9d
+      Type: HistogramChartStyle
+  - Name: LabelStyles
+    Id: g=daa22cea48ded56dbd72bd53714392d8
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=c8793e9f27cfe21f2914b43da94f4057
+      Type: LabelStyle
+  - Name: RadioButtonStyles
+    Id: g=2e7437dcab07be247d18ddfe72f7872a
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2acc0da1396a687fce384b6b00ac9be6
+      Type: RadioButtonStyle
+  - Name: CheckBoxStyles
+    Id: g=d7667036f59814e59a41238736a8f559
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=ff2ab2551a4e5ceba599da8f9f334ce1
+      Type: CheckBoxStyle
+  - Name: RectangleStyles
+    Id: g=b4d69a89d20d25e591ba1d00b845a7d3
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=38702048961d43f326440836e75dd5d6
+      Type: RectangleStyle
+      Children:
+      - Name: BorderThickness
+        Id: g=8023658bf41cf7602c2d8bb0d1120567
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 1.0
+  - Name: ScreenStyles
+    Id: g=cec4174e4ff7635e54a5cc388d3a4398
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=5cab7e38219be51deea9af2d8fe502e0
+      Type: ScreenStyle
+- Name: NativePresentationEngine
+  Id: g=a811e9dec6a20d1152c650209104dab0
+  Type: NativePresentationEngine
+  ReferenceType: HasOrderedComponent
+  Children:
+  - Name: VirtualKeyboard
+    Id: g=21fe91e1a73363fa4f3bd53e69b67363
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardEngineTypeEnum
+  - Name: StartWindow
+    Id: g=8a7d97d123b04433b452624a77036144
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/UI/MainWindow"
+    Children:
+    - Name: Kind
+      Id: g=f54e1f9b320c08a43dccd6e391bc419b
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Window"
+  - Name: StyleSheet
+    Id: g=56ea668eb1d3b66fbea5759e7ce336af
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/UI/DefaultStyleSheet"
+    Children:
+    - Name: Kind
+      Id: g=6bb5cec87d04d78e688b492993cdb60e
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
+  - Name: StartingUser
+    Id: g=184615dd4fc49eec5e646c613edd2245
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Users/Anonymous"
+    Children:
+    - Name: Kind
+      Id: g=7dc6115d8ef78b6bf3e26ba15c007930
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+  - Name: Sessions
+    Id: g=83708f6a126cec4f283b01f7c6109aaa
+    Type: BaseObjectType
+- Name: MainWindow
+  Id: g=01a7e8933afd7c95fe894b0859308138
+  Supertype: Window
+  Children:
+  - Name: Width
+    Id: g=02325946e2613d55f507e250447d5a7e
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1280.0
+  - Name: Height
+    Id: g=fe187883e333f270d95f33e62c5bc61d
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 800.0
+  - Name: Caption
+    Id: g=38daa4daf4e68e5a43d98607322f6d1b
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: DynamicLink
+      Id: g=e34afda66696b6008847f2d9b7f12bc8
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Test_Automah@BrowseName"
+  - Name: NavigationPanel1
+    Id: g=4d812baef4f7bb765483f2fe4b21d38a
+    Type: NavigationPanel
+    Children:
+    - Name: Panels
+      Id: g=98fcabc0aa8c2578d829311f190bf8ed
+      Type: BaseObjectType
+      Children:
+      - Name: Panel1
+        Id: g=8304b5c68273afae7c1e3938187f9594
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=0e62bff8b043ef789a16e4dbb3168ec6
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=17129e1c740ace5019a1449dba9c7af6
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen1"
+          Children:
+          - Name: Kind
+            Id: g=87e07caeff855bf323efbcbb0a6153bc
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel2
+        Id: g=1b3c1c32b524fe6b27f674cdd8462404
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=83f11ceecaeaa7995b143b4200c58e10
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=fa7600f7df18352eef9aba3131fb9959
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen2"
+          Children:
+          - Name: Kind
+            Id: g=79c72657b2371824b61786915c3793b8
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel3
+        Id: g=37ce7241491932b49328007e3acc40c9
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=dcb8e2a7261d4ff5fd8410fb44ae9975
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=8c99023f02f2a6e4b047878362cf0512
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen3"
+          Children:
+          - Name: Kind
+            Id: g=1ddf8077534fb0026a07501e97ce1bb3
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel4
+        Id: g=05feaf65871c6262d97c2700cd644f30
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=69912fbcd5ae403526d2f6b7d905f006
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=69a33b079a351463407073fbde365274
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen4"
+          Children:
+          - Name: Kind
+            Id: g=8c45522ce262307efef30d4698056a9c
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel5
+        Id: g=302f2b00a71b24fcae6b32331f513217
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=0c14da8ef14ca3eeb481e23ead6561a9
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=3ee55f40ee9f9b026a51cf0df8307a86
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen5"
+          Children:
+          - Name: Kind
+            Id: g=e7a7422d8f17b264cf78483503ae8e09
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel6
+        Id: g=9d2373a4ed03f5cdf9985beb1f2f7bbb
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=fdbd88a93773eaf7ec6bc597f4906b10
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=97d0113bc1c34597e7b8379b7b579a73
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen6"
+          Children:
+          - Name: Kind
+            Id: g=91baa7c63310f74ed6d6f3f5d946aeaa
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel7
+        Id: g=9893806df2beb862ed3b424dc5655605
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=853561aabd8d0f7e08b9c7dfa3031249
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=a7cff566b4275723f82a31ca8335defa
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen7"
+          Children:
+          - Name: Kind
+            Id: g=fd921287c47fd2e3c641cc595a03c90b
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel8
+        Id: g=d43a26e48f0ac4e2b85cb178dfe22fc8
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=2555906741a6ef5e9e997c5b3b55846d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=7645915ff1303e045bf0ca7ce82478f9
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Test_Automah/UI/Screens/Screen8"
+          Children:
+          - Name: Kind
+            Id: g=e9888719097b0349513b8274c0e67e9e
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+    - Name: CurrentPanel
+      Id: g=5f10774e1cab7554949543791d9a2b75
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=e6188199c6ede58959c3a48e0a3b4418
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: CurrentTabIndex
+      Id: g=a75f6264d96fffec60621a43329cd036
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Class: Reference
+      Target: ns=5;i=1181
+      Direction: Forward
+    - Class: Reference
+      Target: ns=5;i=1183
+      Direction: Forward
+    - Name: Width
+      Id: g=72001eaeaa2180431b89d608b9e376ba
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=12614064df7395a637f5bee92f9bc171
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: HorizontalAlignment
+      Id: g=377ab8ad1b4d906ca92ff48a2de91a64
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=afec97c477c6e556ae103e774993c6ef
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: TopMargin
+      Id: g=635dd7475fd03ad6abc4db0c8f4c8ca6
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+  - Name: Label1
+    Id: g=fcb219fcc40d55bab659090584d01e00
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=8fb27cdc607a541c7753a855a1cd0a53
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: DynamicLink
+        Id: g=0bdb966303b4b1d5ccf848787d974b81
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "/Objects/Test_Automah/NetLogic/ClockLogic/Time"
+    - Name: LeftMargin
+      Id: g=47f0b45c8074f21c0b6b91eea7316be2
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: TopMargin
+      Id: g=33da9554e67a5efe0bfbb0e89ae193bf
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 16.0
+    - Name: FontSize
+      Id: g=6b5b2d08b267f84e49823d27fed6c76f
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 14.0
+- File: Screens/Screens.yaml
+- File: Keyboards/Keyboards.yaml
+- Name: MioOggetto
+  Id: g=497eee9edc951c41570327b074e92cf1
+  Supertype: Rectangle
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=e80ce4fbe505bbfd6413d43e5806f539
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 209.0
+  - Name: Height
+    Id: g=2d173f969a4f807d0de8576035dcff12
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 109.0
+  - Name: SpinBox1
+    Id: g=29b5eddf4219c803e2badc030c760874
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=c77b511fdf2d00a3052712b419185cda
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=016f49abd9e4c9a062aa322c595bed24
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMioOggetto}/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=01cd6d3fc180ea367f45e3800015a22b
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=085cff8d210af6ff0112fd7c3385ed42
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+  - Name: AliasMioOggetto
+    Id: g=c129ce93c427d361713b9003d941adbc
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=f264345e3675ad11caa301c19a448fc8
+      Type: PropertyType
+      DataType: NodeId
+  - Name: SpinBox2
+    Id: g=ba38d5867222c19afb49a4af61d60000
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=8f0b971757b3f46d9f975c14977934f2
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=7e227bb3bd12643101c5774a2d88ad09
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMioOggetto}/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=95c8030f07f6b2c9a9897b53409211f3
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=fe6e386dfc7b47640775c79ef95fd614
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: LeftMargin
+      Id: g=69f230c4730c285a68ef27985b16fade
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 60.0
+    - Name: TopMargin
+      Id: g=5635048e35fccf307da9e31433807905
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 37.0
+  - Name: ns=9;LibraryReference
+    Id: g=c6eee5b0f382ebfe1cb6bbe654909f53
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    ModellingRule: None
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 9
+      },
+      "Body": {
+       "libraryGuid": "a94a6828cf2c231b8f5a109065b52198",
+       "objectGuid": "ea54bf28a77ab87d5bce3e0e9889511a",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
+- Name: MioOggetto1
+  Id: g=0b97a6705466155dd80e9efd6713332c
+  Supertype: Rectangle
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=6cdb540f3b2460c9581a77ed73a566d0
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 209.0
+  - Name: Height
+    Id: g=1c3ca5437003498d12fbe2bfd8b76a4a
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 109.0
+  - Name: SpinBox1
+    Id: g=f1252ce7555fa42ea42cb20bc20b3f70
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=3edb0ea4b697245bd93e7b202ec63b45
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=2ef21248fd190e740b4ba31999dafe8d
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMioOggetto}/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=45b7ee34c23c98352c807cee869273e4
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=cfd6374ec52e30c35da83dc3201e901d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+  - Name: AliasMioOggetto
+    Id: g=3b86a3c995ba06b4bbe747a47fc7fad8
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=5969d4fb8eda9dad4dc9442824fc0890
+      Type: PropertyType
+      DataType: NodeId
+  - Name: SpinBox2
+    Id: g=04d4acf1b0aa5d856b3b5ba4174c6807
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=e1b0596e3bc11716318dc67cb51a6a2f
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=a32364ee73995acc3a8aaa62b125db64
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMioOggetto}/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=fcc2aa760eeeac2721aecba0abe48990
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=77b9eb57cbc57c76263580bfd7a9aaf9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: LeftMargin
+      Id: g=c8f37302c6b397695090932a999bebad
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 60.0
+    - Name: TopMargin
+      Id: g=42cd228e1109f90851e43b0730deb415
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 37.0
+  - Name: ns=9;LibraryReference
+    Id: g=6523cf5d8a24a5d0f9b50c187e7e8608
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    ModellingRule: None
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 9
+      },
+      "Body": {
+       "libraryGuid": "a94a6828cf2c231b8f5a109065b52198",
+       "objectGuid": "ea54bf28a77ab87d5bce3e0e9889511a",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
+- File: Oggetti/Oggetti.yaml

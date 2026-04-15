@@ -1,0 +1,904 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: Object1
+  Id: g=039d7f487b1838802d449f26c3b25e79
+  Type: BaseObjectType
+  Children:
+  - Name: DigitalAlarm1
+    Id: g=e267368b6beef5afca84b4a7733a7ef4
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=4135516a47d8b5cba14c6be8a874ba4a
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=f52f9f5051ee94be495b39bc51df35fd
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=d58941759594da464152d7140d3fa595
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=942f903016e4be6ed8fd659ed059f6cd
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=510b8b6335060fde440b15f70f582c6e
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=449d632ce57bca13dd1b79fc6cc4e7ed
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=7484a80cf576632bf70202c76440fe69
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=63cd53c03fa07d1ef069cdfc5a49da82
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM1"}
+      Children:
+      - Name: StringFormatter1
+        Id: g=5c2f7f3a05fa780f8b1aeee68cceb5b1
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=e5c3175ad61a4ac8bbb55c3f6f5badb3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"NamespaceIndex":14,"TextId":"{0} - ALM1"}
+        - Name: ns=3;Source0
+          Id: g=8893a66344e06fe9e5b957f5fb2a8f24
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=a9793f459d29d818089e8299c879f8d3
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../NomeMotore"
+            Children:
+            - Name: IsPull
+              Id: g=129ee65e51c735a9a26a61c1e2d8319d
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=78b1fae0d7a514d816b07d1155bae0ce
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+    - Name: NomeMotore
+      Id: g=0dfc2b46c2b8d7d210bf242a1bc848fa
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0"
+      Children:
+      - Name: DynamicLink
+        Id: g=5d17c911f2a9485a995a1c33f55b7762
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}@BrowseName"
+        Children:
+        - Name: Mode
+          Id: g=bfe9e56efc38e56d8bc826ea3031fe88
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+  - Name: AliasMotoreAllarmi
+    Id: g=46ad9388bd274b5c1f917177e77349d2
+    Type: Alias
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/Model/Motore1"
+    Children:
+    - Name: Kind
+      Id: g=c559b57a7c56eda0126f78d2ac873b52
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Objects/Test_Automah/Model/Motore"
+  - Name: DigitalAlarm2
+    Id: g=af6d62ee4ae0cb0edb0aab02e92c0336
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=88257a8e1783afdf53aeb245c9803bea
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=36ff5fa04afd470cef4561b74d6cd3b6
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=c69e4d0f20330ab76b9fe36f771d5ca0
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable2"
+        Children:
+        - Name: Mode
+          Id: g=e4b575e5199a2ac437ffe88cc907d4cc
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=81a77f5f8ff3f5d16ba6103935e7357a
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=216197b7b0c3499dccaf8d622ccb7585
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=3059fd358da0e985c9684f8c28817e00
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=1f1d6c01a5cb37679b46a7b82cdcffd7
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM2"}
+  - Name: DigitalAlarm3
+    Id: g=6aa1f13ed2bcf06df264e58a403aec08
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=fefcde659cb77edcb11e32e63b7be322
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=0638b1069a8346ff4357a600779f0517
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=b51f0e40d2d291684846ec4606afa03f
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=b11cab098eeada164a2af4b521af3e35
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=d8da3c3f5e8e7ea2472c0629367e9735
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=32650e99df8103db13def09506b481f6
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=d88b4b7a4ec8f89a084715d976e3f585
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=c30157d1485cfde09002bbbfe0526a51
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM3"}
+- Name: Object2
+  Id: g=a0e545ec879b1c57d232ef5256993b66
+  Type: BaseObjectType
+  Children:
+  - Name: DigitalAlarm1
+    Id: g=59c1c123fbcb31f3d224010a6b49b7c7
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=6cddc2782478a0192f64a1430328dd36
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=b55a5506534157ace41caca153cfec78
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=69afc02ce869f0380fcbf47a860c4e86
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=c0872d7b6bb2b6f13e60a911cc556012
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=161b2adb76b43e9f805448afebb201ae
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=8c11faa2cad7eedd64e4de7f019c776b
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=db509aeb3f58f6a88f543c5d8a11a362
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=73e84bc17636808ae4a6488eb4a195d4
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM1"}
+      Children:
+      - Name: StringFormatter1
+        Id: g=a4ddef7a898a389dda7e47a4601e206e
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=4ccd5c55b02a9e0edeafe64b7ab2edc6
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"NamespaceIndex":14,"TextId":"{0} - ALM1"}
+        - Name: ns=3;Source0
+          Id: g=f09a60358bdbfe7a16839ead0bee9f99
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=aa84141d70d15e34d8635d624e979923
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../NomeMotore"
+            Children:
+            - Name: IsPull
+              Id: g=959225d732a5112e724b7f608a3621ec
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=377755e2057c1f4070e35df98fc72f97
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+    - Name: NomeMotore
+      Id: g=f8fd17b29e0e7d3457dd0a7fd8dd1298
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0"
+      Children:
+      - Name: DynamicLink
+        Id: g=15c8286330ed8d2adb638c65ae271831
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}@BrowseName"
+        Children:
+        - Name: Mode
+          Id: g=16f52a65ff34b71093524d7e15e7717e
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+  - Name: AliasMotoreAllarmi
+    Id: g=562c2547103e66b84ea4380421333f22
+    Type: Alias
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/Model/Motore2"
+    Children:
+    - Name: Kind
+      Id: g=68af1c49f87d4ba3c0d5cbc73d6d8cd6
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Objects/Test_Automah/Model/Motore"
+  - Name: DigitalAlarm2
+    Id: g=a6cd2242196f31d87eb37b6e0ea70eb1
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=5f5b9046b9431f521ae396dce99bd51b
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=a90ffe357c9368dd6c5205562d132fbb
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=f44c625251b5008f8deaa05fd0ff12bf
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable2"
+        Children:
+        - Name: Mode
+          Id: g=65df79a95f809e1cc928ccc3cc8e7b07
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=a33ebad107fe9ae58e02f18a5a0ad0ca
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=3dd94eb7aecae9212f07d557954068ff
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=73c1236963590d4a8e4dd5c1f79bb8d0
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=d6e60728e4e2a537c8dcc2c6ff7c0bda
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM2"}
+  - Name: DigitalAlarm3
+    Id: g=0507114a2d679c649a874c2cc43ea422
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=53092ce8d98727f5fa39f19b97357f73
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=a081876b13825764963153f981bfb678
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=34fd975701b9d5b1c36e7fc4f760d81b
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=4724cecc97277dbd03e64fac743c0db5
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=502dcbb9185965ecb62de601ba4cad87
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=5dc2f5579dc3badbc03b51cbecb80c6c
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=a96ed639f78e2a74f347164ab2281186
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=975b35be605ef63e10a425dabbb3d6cf
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM3"}
+- Name: Object3
+  Id: g=df11acdfa2089a172edd3dad55c9fd57
+  Type: BaseObjectType
+  Children:
+  - Name: DigitalAlarm1
+    Id: g=d1f205217bd50821fa177dbc7f689608
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=0c2f63640004350e6775a7c096b90cd1
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=5b24985f90935f26ca90711909f165bd
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=bed519a36e1d5b000c946f556bd90a7f
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=7f4136a23dd4e66ced01b999806ce345
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=66f8eade3babb8276c32d38302741554
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=0c5f7d19fa90bbc8f2705015b7885c69
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=32635d3cfa8c26affbcca1ffc27fcb6c
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=8cfa8ea3ee9217b046028ffe9d65e81a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM1"}
+      Children:
+      - Name: StringFormatter1
+        Id: g=bb71999f89c8092f24f3313457b6e651
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=cead97fc7403d1dd0b1ce5e9a6f1488a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"NamespaceIndex":14,"TextId":"{0} - ALM1"}
+        - Name: ns=3;Source0
+          Id: g=8c0c968c61dce7e91d3af1a8464f2ddb
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=32dc7ff72bdfc6b6557aa82d435225ef
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../NomeMotore"
+            Children:
+            - Name: IsPull
+              Id: g=1f26117d95e9cae75665578c54ee87b8
+              Type: BaseVariableType
+              DataType: Boolean
+              Value: true
+        - Name: IsPull
+          Id: g=2f8b6c9020b40400cbb36ed5762cc52b
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+    - Name: NomeMotore
+      Id: g=fe83bbaeb1583e8950ce73b25fd66b1a
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0"
+      Children:
+      - Name: DynamicLink
+        Id: g=ff35ad31e66fedeae9f08e0abe57573f
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}@BrowseName"
+        Children:
+        - Name: Mode
+          Id: g=d81ad5d6ccbdd0076cf8b3cd220f40ab
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+  - Name: AliasMotoreAllarmi
+    Id: g=75e737e839576ad0c7e1855482a1b385
+    Type: Alias
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/Model/Motore3"
+    Children:
+    - Name: Kind
+      Id: g=b860a24bfe3a6f544f5a0cb9c9b4c13d
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Objects/Test_Automah/Model/Motore"
+  - Name: DigitalAlarm2
+    Id: g=3ee24ddf09158513d07c204887146691
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=436c46edeb25a75e514b9680b8c43b44
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=f5ff2a0a9da10e2a36c9e6f3b27d6d26
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=02db78c7047f8dd5979fb1e50ce95235
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable2"
+        Children:
+        - Name: Mode
+          Id: g=08dfc3cef0dcdec0dadfd214e141ebe7
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=070b0b1f3e218d1f24b468b5761ef753
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=65a90786829f0b61c75b87078a39599b
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=72e9f31bf12c43566b9d870a11ff650b
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=7fd39b7d697126e152ed457bb1a7df27
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM2"}
+  - Name: DigitalAlarm3
+    Id: g=9d185a12347d801fc8220a14d5be53ea
+    Type: OffNormalAlarmController
+    Children:
+    - Name: NormalStateValue
+      Id: g=e0e6ab6c626ceb1563c28712319b2715
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: InputValue
+      Id: g=6a30b46242ea554f39b4e779d9d42c38
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=a9003312640a4c04bd646be9e815f2aa
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{AliasMotoreAllarmi}/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=53eb6754419e9d238f1ebace7822a642
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: LastEvent
+      Id: g=9017516748616034298d196ce27facd5
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+    - Class: Reference
+      Target: ns=17;i=81
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=82
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=83
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=130
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=135
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=132
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=146
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=148
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=150
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=152
+      Direction: Forward
+    - Class: Reference
+      Target: ns=17;i=154
+      Direction: Forward
+    - Name: AutoAcknowledge
+      Id: g=caf98788953a7a99378098ffe802945a
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: AutoConfirm
+      Id: g=7030e15dd222b1cf0d9434a6bcee5a3d
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Message
+      Id: g=3ee385add3c3cfae5c9f1ee0e4311c66
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ALM3"}

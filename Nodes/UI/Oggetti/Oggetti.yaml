@@ -1,0 +1,129 @@
+Name: Oggetti
+Id: g=72c250926aa0554222d1b38e2a1e6366
+Type: FolderType
+Children:
+- Name: Obj_Floor
+  Id: g=bff6492e77d1d5eee6a72e1e515e2c7d
+  Supertype: Rectangle
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=285c340b582970d98c3a3ed72f946dd7
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 249.0
+  - Name: Height
+    Id: g=9901ced329a3089b9e397a24d327e955
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 50.0
+  - Name: SpinBox1
+    Id: g=4d9f387e532f0efe8d9349e31cc97816
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=f58052958017c7095948541d6a45fb39
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=a1b1ab6e55001bc5a8fad9cede45767f
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../Appoggio"
+        Children:
+        - Name: Mode
+          Id: g=8fd27c28ad033d5d86e4611aa7df5df1
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=76a9c3b51bb20329d5f6a844d8dba091
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: LeftMargin
+      Id: g=70dbc8590676abbb87ba407a6e28f30a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 90.0
+    - Name: TopMargin
+      Id: g=0146bdc731402d4bb9aa9f144e84b203
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: Appoggio
+    Id: g=9412054c4acee02ebc0a65353143d703
+    Type: BaseDataVariableType
+    DataType: Int32
+- Name: Obj_Floor1
+  Id: g=68f2ca0e91f7cba6446670d921825e79
+  Supertype: Rectangle
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=ee0911730f33d6102b09cd467a8f9885
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 249.0
+  - Name: Height
+    Id: g=aa6ad149a486844874addf52f7571534
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 50.0
+  - Name: SpinBox1
+    Id: g=5b3222e399e2e56b26dc61b77578e93b
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=a7f1599a39077fbdd39541a9acf53fbe
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=910b916d2feef95a40d78713c196e0cf
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "{Alias_Floor}"
+        Children:
+        - Name: Mode
+          Id: g=30a121c6c06d689922f2b3c517229b62
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=f2b9df43db04997210304dc3b945ca7d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: LeftMargin
+      Id: g=118b6fb21e7386a5db34de0dc444208a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 90.0
+    - Name: TopMargin
+      Id: g=aeb2aac7ea3746889339140e99cef208
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: Alias_Floor
+    Id: g=e20fab1400d6247041ac2b6d3713a0e7
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=29c4465ee278ec63d8cf08c238ec0cfa
+      Type: PropertyType
+      DataType: NodeId

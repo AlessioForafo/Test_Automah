@@ -1,0 +1,81 @@
+Name: Test_Automah
+Id: g=df0ec78e290f96801cd7ffb3c7436d28
+Type: ProjectFolder
+Children:
+- Name: Localization
+  Id: g=a1b12af991d96b6b137acd15ea047c84
+  Type: PropertyGroup
+  Children:
+  - Name: Locales
+    Id: g=e21919416e684b956c052528c4551222
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: LocaleFallbackList
+    Id: g=ebca9f9f2dce1d397d1dd9bd80ecc282
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+- Name: Authentication
+  Id: g=5489d0c1fefaf2e04b9d9f8be157a4ff
+  Type: PropertyGroup
+  Children:
+  - Name: DefaultUserFolder
+    Id: g=0a58cb330cb2128a120081080de166fa
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Test_Automah/Security/Users"
+    Children:
+    - Name: Kind
+      Id: g=0cf705795547dc0cd2ac065d64e4fec6
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
+- Name: PasswordPolicy
+  Id: g=c5c91b12fb4dc5a34b6e6c5627f6cd65
+  Type: PasswordPolicy
+  Children:
+  - Name: MaximumPasswordAge
+    Id: g=0a62878e3d4d888e8576954113b4b532
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: EnforcePasswordHistory
+    Id: g=49adbd7c4b8d9aed0a1c95ad24d20296
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 1
+  - Name: MinimumPasswordAge
+    Id: g=9cb37177a90a349df195dac063087a0f
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: MinimumPasswordLength
+    Id: g=471ebbf0837873f2598f9f07a40d3856
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 8
+- Name: AlarmConfiguration
+  Id: g=7714372fb92a225b3ee2aeba7e49fa76
+  Type: PropertyGroup
+- File: UI/UI.yaml
+- File: Model/Model.yaml
+- File: Converters/Converters.yaml
+- File: Alarms/Alarms.yaml
+- File: Recipes/Recipes.yaml
+- File: Loggers/Loggers.yaml
+- File: DataStores/DataStores.yaml
+- File: Reports/Reports.yaml
+- File: 'OPC-UA/OPC-UA.yaml'
+- File: MQTT/MQTT.yaml
+- File: CommDrivers/CommDrivers.yaml
+- File: NetLogic/NetLogic.yaml
+- File: Security/Security.yaml
+- File: System/System.yaml
+- File: Translations/Translations.yaml
+- File: Retentivity/Retentivity.yaml
+- Name: RuntimeOptimization
+  Id: g=90fd1dd7349c3b2021439f74f7128ead
+  Type: PropertyGroup

@@ -1,0 +1,125 @@
+Name: Model
+Id: g=3586a8876508c4081902f160ef1fc0d1
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Id: g=f4cb7fcfb3741677b82874b21e4f4d3b
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: MiaTestVariable
+  Id: g=a1b01a5040c1adb457a3f344614235c9
+  Supertype: BaseObjectType
+  Children:
+  - Name: Variable1
+    Id: g=bd03cc3018a3032f711e04f5fe0cec39
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Variable2
+    Id: g=682733ca7e6d2c8c0bab981fb745ea54
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Variable3
+    Id: g=2bf675d5c9ecd9b3f9f7f3478914ff1e
+    Type: BaseDataVariableType
+    DataType: Int32
+- Name: MiaTestVariable1
+  Id: g=b1c5f050039be4d3923bdec130462353
+  Type: MiaTestVariable
+  Children:
+  - Name: Variable1
+    Id: g=515e34f81f555360c821800e5c1cdcca
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 10
+  - Name: Variable2
+    Id: g=8533a94e489ac2137da495d67c18782c
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 20
+  - Name: Variable3
+    Id: g=4b61c2616877949f7fd6c06f39d434d5
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 30
+- Name: Pippo
+  Id: g=c8c1193547eeb492e6ae096b7071310b
+  Type: BaseObjectType
+  Children:
+  - Name: Variable1
+    Id: g=75174aa912efc13cc820adb90ec6ebe1
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 999
+  - Name: Variable3
+    Id: g=323cced662ea3a6e0393d36421eb54ec
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 55
+  - Name: Paperino
+    Id: g=f300a9706b6894d8c9dade1554e8caeb
+    Type: BaseDataVariableType
+    DataType: Int32
+- Name: Motore
+  Id: g=4e552f7c8d2f6a34bddd37ac542ec44c
+  Supertype: BaseObjectType
+  Children:
+  - Name: Variable1
+    Id: g=a2f44ef1b036c08fa560fd8bb5aacf3f
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable2
+    Id: g=71a6ab53b586b633c89b13808cb3c3be
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable3
+    Id: g=ab8a2b0f92b0af685295561f03b140a9
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Motore1
+  Id: g=b7e78ce2b38711977ae1d14002ee3210
+  Type: Motore
+  Children:
+  - Name: Variable1
+    Id: g=4e6b6c19b1e82e2b1ea9672a6f47f050
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable2
+    Id: g=d9df8c10dce1c5bec029cd348b311cb8
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable3
+    Id: g=4ce3056509822f23345d83d3676f4b63
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Motore2
+  Id: g=7a493e951435e2c841cf9121a1857339
+  Type: Motore
+  Children:
+  - Name: Variable1
+    Id: g=a81e0201ca0f5ea0b3f2d331b536aaa1
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable2
+    Id: g=5c847e041b9a033ae083f0f1ae4135c9
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable3
+    Id: g=7d8d60d2269efb16a7c09599ffc8c1a7
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Motore3
+  Id: g=24f53486e49e039c0537e482904087ce
+  Type: Motore
+  Children:
+  - Name: Variable1
+    Id: g=1b5d99f455c1e156863683b34cfaae2e
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable2
+    Id: g=318af616e5b28db0093d06026fb5ea1b
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: Variable3
+    Id: g=4834e2fb857a998ba560d3887d6c9288
+    Type: BaseDataVariableType
+    DataType: Boolean

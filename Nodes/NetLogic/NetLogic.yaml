@@ -1,0 +1,84 @@
+Name: NetLogic
+Id: g=552c18b9fff989d3efdb38a0ef5091ca
+Type: NetLogicCategoryFolder
+Children:
+- Name: ClockLogic
+  Id: g=a4d19cb8d840cbce58db1075b9e5663c
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: Time
+    Id: g=c250e4ab8125c1d694760680b57d3a4a
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Children:
+    - Name: Year
+      Id: g=e320e5470291c9f2c15df4ab2d604be5
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Month
+      Id: g=309adbf71abdd4bac830cbb32b4db732
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Day
+      Id: g=c017141b4f078e91d2b12b01bea272c0
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Hour
+      Id: g=9aa7ee5518cc3c185b74dbfabf1b96d6
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Minute
+      Id: g=83c1e7eba8772c982dc7d820233487de
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Second
+      Id: g=f7332b9472683e6a6b13c67407316c00
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: UTCTime
+    Id: g=1861adb004fce130faee558a53c7b348
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Children:
+    - Name: Year
+      Id: g=202ea16c2d5cc92eec2e87c96aad1abd
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Month
+      Id: g=451ce34d6e3ffc7f7379f9f100aabc0e
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Day
+      Id: g=49032edc1893fcb9ec49ad02905b1c0f
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Hour
+      Id: g=423118e90ce859d8219fe4083dc36722
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Minute
+      Id: g=604fbedff958e33258be69a9694349e9
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Second
+      Id: g=6159ee543cf6fcdc6db805c436501b8c
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: ns=9;LibraryReference
+    Id: g=ba74e1eef0fa82c521e4387fab1c8838
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 9
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "9996e8e9dc11a5c3e3631c6fb9425d2d",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
